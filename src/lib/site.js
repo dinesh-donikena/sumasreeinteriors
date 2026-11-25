@@ -10,7 +10,7 @@ export const SITE = {
   smsHref: "sms:+917097755921",
 
   // The business email (footer, Contact page and the form's email option).
-  email: "sumasreeinteriors298@gmail.com",
+  email: "sumasree298@gmail.com",
   // ⚠ PLACEHOLDER — facebook.com/ is just Facebook's front page. Replace it
   // with the business's own page once it exists, or set it to null to hide
   // the icon everywhere (footer and Contact).
